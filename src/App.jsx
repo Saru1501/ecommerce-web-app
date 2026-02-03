@@ -1,12 +1,10 @@
-
 import './App.css'
+import NavBar from './components/Navbar.jsx';
 
 function App() {
-  
-
-  return (
+  return ( 
     <>
-      <h1 className='text-4xl font-bold text-blue-500'>hello</h1>
+      <NavBar></NavBar>
     </>
   )
 }
